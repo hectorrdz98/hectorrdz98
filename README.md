@@ -26,11 +26,6 @@ Focused on shipping real products, not prototypes.
 ### 2. Public Micro-Tools
 Small, useful apps designed for real users.
 
-Current projects:
-- **Split Fast** — frictionless bill splitting
-- **Freelance 0** — user friendly timesheet / invoice management tool
-- More lightweight tools coming soon
-
 These projects are experiments in distribution, UX, and shipping fast.
 
 ---
